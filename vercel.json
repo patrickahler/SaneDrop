@@ -1,0 +1,20 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/aggregate",
+      "schedule": "0 2 * * *"
+    },
+    {
+      "path": "/api/cron/generate",
+      "schedule": "0 4 * * *"
+    },
+    {
+      "path": "/api/cron/send",
+      "schedule": "0 5,6,7,8,11,12,18,19 * * *"
+    },
+    {
+      "path": "/api/cron/learn",
+      "schedule": "0 0 * * 0"
+    }
+  ]
+}

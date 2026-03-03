@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /onboard
+Disallow: /api
+
+Sitemap: https://sanedrop.com/sitemap.xml
