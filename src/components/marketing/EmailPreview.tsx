@@ -2,116 +2,68 @@
 
 export function EmailPreview() {
   return (
-    <div className="mx-auto max-w-2xl overflow-hidden rounded-xl border border-gray-200 bg-white shadow-lg">
-      <div className="border-l-4 border-teal-500 p-6 sm:p-8">
-        {/* Header */}
-        <div className="mb-6">
-          <p className="text-xs font-medium uppercase tracking-wider text-gray-400">
-            Daily Digest &middot; Monday, January 19, 2026
-          </p>
-          <p className="mt-1 text-xs text-gray-400">
-            5-minute read. Start the week tight and intentional.
-          </p>
+    <div className="mx-auto max-w-2xl overflow-hidden rounded-xl bg-white shadow-lg">
+      {/* Email header - teal bar */}
+      <div className="flex items-center gap-3 bg-teal-500 px-6 py-4">
+        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-teal-600 text-sm font-bold text-white">
+          S
         </div>
-
-        {/* Self Improvement */}
-        <div className="mb-6">
-          <p className="mb-4 text-xs font-bold uppercase tracking-widest text-gray-300">
-            ━━━ SELF IMPROVEMENT ━━━
-          </p>
-
-          <div className="mb-4">
-            <p className="mb-1 text-sm font-semibold text-gray-900">Dad 👨‍👦</p>
-            <p className="text-sm leading-relaxed text-gray-600">
-              <strong>Action: Do a quiet competence rep.</strong> Invite your kid to help with
-              a real task. Say: &quot;Watch once. Then you do it. I&apos;ll stay close.&quot; Do not
-              praise mid-task. At the end say: &quot;You handled that.&quot;
-            </p>
-          </div>
-
-          <div className="mb-4">
-            <p className="mb-1 text-sm font-semibold text-gray-900">Husband 💍</p>
-            <p className="text-sm leading-relaxed text-gray-600">
-              <strong>One move: Reduce decision load.</strong> Say: &quot;I&apos;ve already decided
-              dinner and timing. You&apos;re off the hook.&quot; Then execute. Removing small
-              decisions builds connection faster than emotional processing on busy days.
-            </p>
-          </div>
-
-          <div className="mb-4">
-            <p className="mb-1 text-sm font-semibold text-gray-900">Health 🧠</p>
-            <p className="text-sm leading-relaxed text-gray-600">
-              <strong>Measurable target:</strong> Strength + mobility combo: 25 minutes total.
-              15 min compound lifts, 10 min posture work. Directly supports longevity, posture,
-              and energy.
-            </p>
-          </div>
+        <div>
+          <p className="text-sm font-semibold text-white">SaneDrop Daily</p>
+          <p className="text-xs text-teal-100">Monday &middot; 2 min read</p>
         </div>
+      </div>
 
-        {/* Business */}
+      {/* Email body */}
+      <div className="p-6 sm:p-8">
+        <h3 className="mb-6 text-center text-lg font-bold text-gray-900">
+          Good morning! Here&apos;s your personalized briefing.
+        </h3>
+        <hr className="mb-6 border-gray-200" />
+
+        {/* Career */}
         <div className="mb-6">
-          <p className="mb-4 text-xs font-bold uppercase tracking-widest text-gray-300">
-            ━━━ BUSINESS IMPROVEMENT ━━━
+          <span className="mb-2 inline-block rounded border border-gray-200 px-2 py-0.5 text-xs font-medium text-gray-500">
+            Career
+          </span>
+          <h4 className="mb-1 text-base font-bold text-gray-900">
+            The 3 skills that will matter most in 2026
+          </h4>
+          <p className="text-sm leading-relaxed text-gray-500">
+            Based on hiring trends across 500+ tech companies. Hint: it&apos;s not just about AI prompting (though that helps).
           </p>
-
-          <div className="mb-4">
-            <p className="mb-1 text-sm font-semibold text-gray-900">Baby Blues (E-commerce) 🍼</p>
-            <p className="text-sm leading-relaxed text-gray-600">
-              <strong>Strategic lens: Reduce buyer anxiety velocity.</strong> The faster
-              uncertainty appears after checkout, the more refunds rise. Elite brands manage
-              the first 72 hours post-purchase with clear &quot;what happens next&quot; messaging.
-            </p>
-          </div>
-
-          <div className="mb-4">
-            <p className="mb-1 text-sm font-semibold text-gray-900">Castle (Hotel Biz Dev) 🏨</p>
-            <p className="text-sm leading-relaxed text-gray-600">
-              <strong>BD coaching: Lead with operational clarity, not vision.</strong> Owners
-              want to know: Who decides when something goes wrong. How fast information moves.
-              Frame Castle as the system that keeps performance stable.
-            </p>
-          </div>
         </div>
 
         {/* News */}
         <div className="mb-6">
-          <p className="mb-4 text-xs font-bold uppercase tracking-widest text-gray-300">
-            ━━━ NEWS ━━━
-          </p>
-
-          <div className="mb-3">
-            <p className="mb-1 text-sm font-semibold text-gray-900">Money 💵</p>
-            <ol className="space-y-0.5 text-sm text-gray-600">
-              <li>1. Markets open cautious as investors reassess growth vs stability.</li>
-              <li>2. Credit remains tight for commercial real estate tied to hospitality.</li>
-              <li>3. Capital favors cash-flow predictability over expansion stories.</li>
-            </ol>
-          </div>
-
-          <div className="mb-3">
-            <p className="mb-1 text-sm font-semibold text-gray-900">Hawai&#699;i 🌺</p>
-            <ol className="space-y-0.5 text-sm text-gray-600">
-              <li>1. Waikiki retail adjusting after major duty-free exits.</li>
-              <li>2. Luxury travel outperforms mass international tourism.</li>
-              <li>3. Hotels expand automation to offset labor constraints.</li>
-            </ol>
-          </div>
-        </div>
-
-        {/* Talking Point */}
-        <div>
-          <p className="mb-4 text-xs font-bold uppercase tracking-widest text-gray-300">
-            ━━━ DAILY TALKING POINT ━━━
-          </p>
-          <p className="mb-1 text-sm font-semibold text-gray-900">🗣️</p>
-          <p className="text-sm italic text-gray-700">
-            &quot;Speed matters, but clarity decides.&quot;
-          </p>
-          <p className="mt-1 text-sm text-gray-600">
-            Apply it today. In family, health, and business, fewer decisions done well
-            beat many done fast.
+          <span className="mb-2 inline-block rounded border border-gray-200 px-2 py-0.5 text-xs font-medium text-gray-500">
+            News
+          </span>
+          <h4 className="mb-1 text-base font-bold text-gray-900">
+            Fed signals rate cuts coming sooner than expected
+          </h4>
+          <p className="text-sm leading-relaxed text-gray-500">
+            What this means for your mortgage, savings, and investment portfolio. Here&apos;s the 2-minute breakdown.
           </p>
         </div>
+
+        {/* Life */}
+        <div className="mb-6">
+          <span className="mb-2 inline-block rounded border border-gray-200 px-2 py-0.5 text-xs font-medium text-gray-500">
+            Life
+          </span>
+          <h4 className="mb-1 text-base font-bold text-gray-900">
+            The morning routine backed by 47 studies
+          </h4>
+          <p className="text-sm leading-relaxed text-gray-500">
+            Forget the 4AM wake-up hustle. Science says this simple habit beats all the productivity hacks.
+          </p>
+        </div>
+
+        <hr className="mb-4 border-gray-200" />
+        <p className="text-center text-sm italic text-teal-600">
+          That&apos;s your daily drop. See you tomorrow.
+        </p>
       </div>
     </div>
   )
